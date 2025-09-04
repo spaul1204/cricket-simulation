@@ -1,0 +1,19 @@
+{
+  "name": "cricket-simulation",
+  "version": "1.0.0",
+  "description": "EverestEngineering coding challenge - cricket simulation (seedable RNG, TDD-ready).",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js",
+    "start:challenge1": "node src/cli.js --challenge=1",
+    "start:challenge2": "node src/cli.js --challenge=2",
+    "start:challenge3": "node src/cli.js --challenge=3",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand"
+  },
+  "dependencies": {
+    "seedrandom": "^3.0.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
